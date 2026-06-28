@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "248125419170",
+    "project_id": "health-tracking-2cf46",
+    "storage_bucket": "health-tracking-2cf46.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:248125419170:android:18b1988282a77f6d91b1fb",
+        "android_client_info": {
+          "package_name": "com.example.health_tracking_and_nutritio_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJO6utZ_7S1bgbmW3B3b2yYMzut27gsac"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

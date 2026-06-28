@@ -1,0 +1,44 @@
+import 'package:flutter/material.dart';
+import 'package:health_tracking_and_nutritio_app/core/untils/app_assets.dart';
+import 'package:health_tracking_and_nutritio_app/core/untils/app_colors.dart';
+import 'package:health_tracking_and_nutritio_app/core/untils/app_text_style.dart';
+
+class CustomCategoryListViewItem extends StatelessWidget {
+  const CustomCategoryListViewItem({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      width: 74,
+      height: 150,
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(5),
+        boxShadow: [
+          BoxShadow(
+            color: AppColors.grey,
+            blurRadius: 10,
+            offset: const Offset(0, 7),
+          ),
+        ],
+      ),
+      child: Column(
+        children: [
+          Container(
+            width: 74,
+            height: 96,
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(5),
+              image: const DecorationImage(
+                image: AssetImage(Assets.forgetPasswordImage),
+                fit: BoxFit.fill,
+              ),
+            ),
+          ),
+          const SizedBox(height: 11),
+          Text("Lionheart", style: CustomTextStyles.poppins500style14),
+        ],
+      ),
+    );
+  }
+}

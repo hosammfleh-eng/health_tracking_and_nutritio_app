@@ -1,0 +1,49 @@
+import 'package:flutter/material.dart';
+import 'package:health_tracking_and_nutritio_app/core/untils/app_text_style.dart';
+import 'package:health_tracking_and_nutritio_app/features/on_bording/presentation/views/widgets/custom_smooth_page_indecator.dart';
+
+import '../../../data/models/on_boarding_model.dart';
+
+class OnBoardingWidgetBody extends StatelessWidget {
+const OnBoardingWidgetBody({super.key, required this.controller, this.onPageChanged});
+final PageController controller;
+final Function(int)? onPageChanged;
+
+@override
+Widget build(BuildContext context) {
+return SizedBox(
+  height: 500,
+  child: PageView.builder(
+      onPageChanged: onPageChanged,
+      physics: const BouncingScrollPhysics(),
+      controller: controller,
+      itemCount: onBoardingData.length,
+
+      itemBuilder: (context,index){
+        return Column(
+          children: [
+            Container(
+              height: 290,
+              width: 343,
+              decoration:  BoxDecoration(
+                image:  DecorationImage(
+                  image:   AssetImage(
+                        onBoardingData[index].imagepath
+                    ),fit: BoxFit.fill
+                )
+              ),
+            ),
+            SizedBox(height: 24,),
+            CustomSmoothPageIndecator(controller: controller),
+            SizedBox(height: 32,),
+            Text(onBoardingData[index].title,style: CustomTextStyles.poppins300style16,
+            textAlign: TextAlign.center,
+              maxLines: 2,
+            )
+          ],
+        );
+
+  }),
+);
+}
+}
